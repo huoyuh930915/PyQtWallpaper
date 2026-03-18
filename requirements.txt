@@ -1,0 +1,12 @@
+# PyQtWallpaper dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Qt6 bindings
+PyQt6>=6.6.0
+
+# Multimedia support (QMediaPlayer, QVideoWidget, QAudioOutput)
+# Required for video wallpaper playback
+PyQt6-Qt6>=6.6.0
+
+# Optional: only needed if HTML/WebEngine wallpapers are re-enabled
+# PyQt6-WebEngine>=6.6.0

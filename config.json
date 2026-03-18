@@ -1,0 +1,11 @@
+{
+  "path": "H:/sd-workspace/ComfyUI/user/default/workflows/wallpaper/wallpaper_video_wan2_2_14B_i2v.json",
+  "layout": 1,
+  "interval": 0,
+  "output_image_width": 1080,
+  "output_image_height": 1920,
+  "positive_prompt": "",
+  "negative_prompt": "bad quality, low quality, blurry, deformed, disfigured, lowres, bad anatomy, bad hands, text, error",
+  "output_image_path": "H:/sd-workspace/ComfyUI/output/wallpaper_output.png",
+  "output_video_path": "H:/sd-workspace/ComfyUI/output/video/wallpaper_output.mp4"
+}
